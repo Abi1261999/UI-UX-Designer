@@ -1,16 +1,25 @@
-# React + Vite
+# UI/UX Designer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+React + Vite implementation of a UI/UX designer portfolio landing page based on
+the supplied reference image.
 
-Currently, two official plugins are available:
+## Development
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```sh
+npm install
+npm run dev
+```
 
-## React Compiler
+## Available scripts
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- `npm run dev` starts the local Vite server.
+- `npm run build` creates the production build.
+- `npm run lint` runs Oxlint.
+- `npm run preview` serves the production build locally.
 
-## Expanding the Oxlint configuration
+## Image replacement workflow
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+The current design uses CSS-generated placeholder artwork with fixed card sizes
+and aspect ratios. When final images are provided, add them under `public/` or
+`src/assets/`, then replace the matching placeholder block in `src/App.jsx`
+while preserving the surrounding container classes to avoid layout shifts.

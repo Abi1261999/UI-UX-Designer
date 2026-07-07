@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Portfolio favicon">
+  <rect width="64" height="64" rx="18" fill="#22211f"/>
+  <path fill="#e8a232" d="M17 19h30v8H17z"/>
+  <path fill="#fbf7f2" d="M17 32h22v8H17z"/>
+  <circle cx="46" cy="42" r="5" fill="#e8a232"/>
+</svg>
